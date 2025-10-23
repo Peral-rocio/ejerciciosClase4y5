@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 60px;
+    text-align: center;
+}
+
+h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+ul{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 15px;
+    list-style: none;
+}
+
+li{
+    height: 100px;
+}
+
+/* paleta moderna */
+
+.blanco{
+    background-color: #F5F7FA;
+} 
+.gris-moderna{
+    background-color: #AAB2BD ;
+} 
+     
+.azul-moderna{
+    background-color: #2C3E50;
+    color: white;
+}  
+.verde-moderna{
+    background-color: #1ABC9C;
+} 
+.coral{
+    background-color: #E67E7E;
+}
+
+/* paleta naturaleza */
+
+.beige{
+    background-color:rgb(217, 203, 178) ;
+}
+               
+.verde-naturaleza{
+    background-color: rgb(138, 154, 91);
+    color: white;
+}
+  
+.marron-naturaleza{
+    background-color: rgb(110, 88, 73);
+    color: white;
+} 
+               
+.gris-naturaleza{
+    background-color: rgb(166, 162, 159);
+  }
+                
+.verde-naturaleza{
+    background-color:rgb(76, 91, 61) ;
+} 
+
+/* paleta verano */
+
+.rosa{
+    background-color: hsl(0, 90%, 70%);
+} 
+                   
+.naranja{
+    background-color: hsl(28, 100%, 73%)
+}
+                    
+.amarillo{
+    background-color:hsl(43, 100%, 71%) ;
+} 
+                    
+.lavanda{
+    background-color:  hsl(241, 100%, 82%);
+} 
+                    
+.azul-verano{
+    background-color: hsl(242, 39%, 46%);
+    color: white;
+}

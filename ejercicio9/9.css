@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: monospace;
+}
+
+h1{
+    font-size: 30px;
+    margin: 10px;
+    text-align: center;
+}
+
+h2{
+    font-size: 18px;
+    margin: 5px;
+    padding: 5px;
+}
+
+.contenedor{
+    margin: 15px;
+}
+
+h3{
+    font-size: 14px;
+    margin: 3px;
+}
+
+.fecha{
+    font-size: 10px;
+    color: rgb(150, 150, 150);
+}
+
+.salida{
+    color: red;
+}
+
+.ingreso{
+    color: green;
+}
+
+footer{
+    margin: 10px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    color: teal;
+}

@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+    font-family: monospace;
+    margin: 20px;
+}
+
+ul{
+    list-style: none;
+    color: white;
+}
+
+li{
+    padding: 20px;
+}
+
+.temperatura-0{
+  background-color: rgba(0, 0, 255, 0.863);
+}
+
+.temperatura-5{
+    background-color: #1C00E3;
+    
+}
+.temperatura-10{
+    background-color: #3800C7;
+}
+.temperatura-15{
+    background-color: #5500AB;
+}
+.temperatura-20{
+    background-color: #71008F;
+}
+.temperatura-25{
+    background-color: #8D0073;
+}
+.temperatura-30{
+    background-color: #aa0058ec;
+}
+.temperatura-35{
+    background-color: #c6003bec;    
+}
+.temperatura-40{
+    background-color: #E2001F;
+    
+}
+.temperatura-45{
+    background-color: #fc0909f3;
+}
+.temperatura-50{
+    background-color: red;
+    
+}

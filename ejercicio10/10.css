@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-size: "Caveat", cursive;
+}
+
+h1{
+    font-family: "Bitcount Grid Single", system-ui;
+    font-size: 40px;
+    margin: 5px;
+    text-align: center;
+}
+h2{
+    font-size: 20px;
+    margin: 5px;
+    padding: 10px;
+}
+
+.pendiente{
+    background-color: rgba(0, 0, 255, 0.685);
+    padding: 10px;
+    margin: 3px;
+    border: black 1px solid;
+    
+}
+
+.haciendo{
+    background-color: rgba(255, 166, 0, 0.568);
+    padding: 10px;
+    margin: 3px;
+    border: 1px solid black;
+}
+
+.realizada{
+    background-color: rgba(0, 128, 0, 0.486);
+    padding: 10px;
+    margin: 3px;
+    border: solid black 1px;
+}
+
+.cancelada{
+    background-color: rgba(255, 0, 0, 0.521);
+    padding: 10px;
+    margin: 3px;
+    border: solid black 1px;
+}
+
+.contenedor-seccion{
+    height: 100px;
+    background-color: wheat;
+    text-align: center;
+     font-size: 22px;
+     font-weight: 600;
+   padding: 50px;
+   border: solid black 1px;
+    padding: 10px;
+    margin: 3px;
+}
+
+#link{
+    text-decoration: none;
+    color:purple;
+}
+
+footer{
+    height: 30px;
+    background-color: rgba(0, 255, 128, 0.555);
+    font-size: 18px;
+    text-align: center;
+    padding: 15px;
+    font-family: "Bitcount Grid Single", system-ui;
+     padding: 10px;
+    margin: 3px;
+
+}

@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+li{
+    list-style: none;
+}
+
+.fruta1{
+    background-color: red;
+    height: 80px;
+}
+.fruta2{
+    background-color: yellow;
+    height: 80px;
+}
+.fruta3{
+    background-color: rgb(36, 192, 36);
+    height: 80px;
+}
+.fruta4{
+    background-color: orange;
+    height: 80px; 
+}
+.fruta5{
+    background-color: khaki;
+    height: 80px;
+}
+.fruta6{
+    background-color: rgb(185, 255, 72);
+    height: 80px;
+}
+.fruta7{
+    background-color: rgb(136, 21, 243);
+    height: 80px;
+}
+.fruta8{
+    background-color: rgb(142, 69, 133);
+    height: 80px;
+}
+.fruta9{
+    background-color:  rgb(79, 134, 247);
+    height: 80px;
+    
+}
+.fruta10{
+    background-color: rgb(241, 77, 137);
+    height: 80px;
+}

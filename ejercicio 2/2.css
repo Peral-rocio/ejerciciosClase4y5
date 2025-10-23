@@ -1,0 +1,40 @@
+body{
+    background-color: #212121;
+    color:  #FAFAFA;
+}
+
+h1{
+    color: cadetblue;
+    font-size: 120px;
+    font-family: "Pinyon Script", cursive;
+    font-weight: 900;
+}
+
+.nombre{
+    color: burlywood
+}
+
+
+.presentacion{
+    font-family: "Metamorphous", serif;
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.profesorado{
+    color: cadetblue;
+}
+
+.preceptora{
+    color: crimson;
+}
+
+.desarrolladora{
+    color: darkgreen;
+}
+
+.parrafo-footer{
+    color: cadetblue;
+    font-size: 50px;
+    font-family: "Pinyon Script", cursive;
+}

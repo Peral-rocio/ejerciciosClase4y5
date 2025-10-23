@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Caveat", cursive;
+    font-size: 20px;
+}
+
+h2{
+    font-size: 35px;
+    text-align: center;
+    margin: 10px;
+    padding: 5px;
+}
+
+.contenedor-comentario{
+    margin: 5px;
+    padding: 5px;
+}
+
+h3, a{
+    color: blue;
+    text-decoration: none;
+}
+
+.fecha{
+    font-size: 16px;
+    color: rgb(146, 145, 145);
+}
+
+.contenedor-span{
+    background-color: rgb(184, 184, 184);
+    margin: 3px;
+    display: inline;
+}
+
+span{
+    margin: 5px;
+}

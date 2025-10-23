@@ -1,0 +1,30 @@
+
+h1{
+    font-family: "Pacifico", cursive;
+    font-size: 80px;
+
+}
+
+.parrafo-texto1{
+    color: gray;
+    font-family: "Lexend", sans-serif;
+}
+
+a{
+    color: skyblue;
+    text-decoration: none;
+}
+
+.parrafo-texto{
+     font-family: "Lexend", sans-serif;
+}
+
+
+.parrafo-3{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+i{
+    font-weight: 500;
+}
+
